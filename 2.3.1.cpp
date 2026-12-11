@@ -19,7 +19,6 @@ public:
         cout << "Roll No: " << rollNo << endl;
     }
 
-    // static member function
     static void showCount() {
         cout << "Total Students: " << count << endl;
     }
